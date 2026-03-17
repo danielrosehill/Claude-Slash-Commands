@@ -521,3 +521,4 @@ This repository is part of a collection of Claude Code resources:
 - **[Smithery-Claude-Code-MCP-Jumpstarter](https://github.com/danielrosehill/Smithery-Claude-Code-MCP-Jumpstarter)** - MCP server configurations and jumpstart guides
 - **[Cool-Claude-Code-Stuff](https://github.com/danielrosehill/Cool-Claude-Code-Stuff)** - Collection of interesting Claude Code workflows and patterns
 - **[Non-Code-Claude-Code](https://github.com/danielrosehill/Non-Code-Claude-Code)** - Claude Code usage for non-coding tasks
+- **[playwright-qa-skills](https://github.com/sharmasundip/playwright-qa-skills)** - Professional QA pipeline for Claude Code including auth setup, recording reviewer, and automated test healing
