@@ -1,14 +1,63 @@
+[![Part of the Daniel Rosehill Index Collection](https://img.shields.io/badge/Index%20Collection-Main%20Index-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Index)
+
 # Claude Slash Commands
 
 [![Claude Code](https://img.shields.io/badge/Claude-Code-8A2BE2?logo=anthropic&logoColor=white)](https://claude.ai/claude-code)
-[![Claude Code Projects](https://img.shields.io/badge/Claude%20Code-Projects%20Index-8A2BE2?logo=github)](https://github.com/danielrosehill/Claude-Code-Repos-Index)
-[![Master Index](https://img.shields.io/badge/Master-Index-blue?logo=github)](https://github.com/danielrosehill/Github-Master-Index)
+[![Claude Code Projects](https://img.shields.io/badge/Claude%20Code-Projects%20Index-8A2BE2?logo=github)](https://github.com/danielrosehill/Claude-Code-Projects-Index)
 
-![Python](https://img.shields.io/badge/python-3.8+-blue.svg)
-![Shell](https://img.shields.io/badge/shell-bash-green.svg)
-![Commands](https://img.shields.io/badge/commands-357-brightgreen.svg)
+A curated collection of custom slash commands for Claude Code CLI, designed to streamline common development workflows and enforce consistent patterns across projects. This repo also serves as the index for standalone slash command repositories.
 
-A curated collection of custom slash commands for Claude Code CLI, designed to streamline common development workflows and enforce consistent patterns across projects.
+*Last updated: 2026-03-25*
+
+---
+
+## Standalone Slash Command Repos
+
+Individual slash command repos for specific purposes:
+
+### Claude-Code-Linux-Desktop-Slash-Commands
+Slash commands for Linux desktop sysadmin with Claude Code (or any other agent)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Claude--Code--Linux--Desktop--Slash--Commands-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Code-Linux-Desktop-Slash-Commands)
+
+### Claude-File-Organiser-Super-Slash
+One big slash command for filesystem tidying
+
+[![GitHub](https://img.shields.io/badge/GitHub-Claude--File--Organiser--Super--Slash-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-File-Organiser-Super-Slash)
+
+### Claude-Slash-Commands-Home
+Home-level slash commands configuration
+
+[![GitHub](https://img.shields.io/badge/GitHub-Claude--Slash--Commands--Home-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Slash-Commands-Home)
+
+### AI-Human-Attribution-Adder
+Slash command for AI agents to note who did what
+
+[![GitHub](https://img.shields.io/badge/GitHub-AI--Human--Attribution--Adder-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/AI-Human-Attribution-Adder)
+
+### Claude-App-Optimiser
+System prompt, slash command, and agent for codebase optimization
+
+[![GitHub](https://img.shields.io/badge/GitHub-Claude--App--Optimiser-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-App-Optimiser)
+
+### Claude-Document-This
+Slash command for asking Claude Code to document fixes to various target filesystems
+
+[![GitHub](https://img.shields.io/badge/GitHub-Claude--Document--This-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Document-This)
+
+### Claude-MD-Chunk
+Slash command for splitting up CLAUDE.md files
+
+[![GitHub](https://img.shields.io/badge/GitHub-Claude--MD--Chunk-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-MD-Chunk)
+
+### No-Wheel-Inventions
+Slash command for Claude (and agents) to encourage them to avoid reinventing the wheel
+
+[![GitHub](https://img.shields.io/badge/GitHub-No--Wheel--Inventions-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/No-Wheel-Inventions)
+
+---
+
+## Commands In This Repo
 
 ## Command Organization Visualization
 
@@ -511,13 +560,8 @@ The index provides:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## Related Repositories
+## Related Indices
 
-This repository is part of a collection of Claude Code resources:
-
-- **[Claude-Code-Repos-Index](https://github.com/danielrosehill/Claude-Code-Repos-Index)** - Comprehensive index of all Claude Code related repositories
-- **[Claude-Code-Writing-Squad](https://github.com/danielrosehill/Claude-Code-Writing-Squad)** - Specialized writing-focused agents for Claude Code
-- **[Claude-Sub-Agent-Network](https://github.com/danielrosehill/Claude-Sub-Agent-Network)** - Network of sub-agents for complex multi-step tasks
-- **[Smithery-Claude-Code-MCP-Jumpstarter](https://github.com/danielrosehill/Smithery-Claude-Code-MCP-Jumpstarter)** - MCP server configurations and jumpstart guides
-- **[Cool-Claude-Code-Stuff](https://github.com/danielrosehill/Cool-Claude-Code-Stuff)** - Collection of interesting Claude Code workflows and patterns
-- **[Non-Code-Claude-Code](https://github.com/danielrosehill/Non-Code-Claude-Code)** - Claude Code usage for non-coding tasks
+- **[Claude Code Projects Index](https://github.com/danielrosehill/Claude-Code-Projects-Index)** — Master index of all Claude Code repos
+- **[Claude Code Workspace Templates Index](https://github.com/danielrosehill/Claude-Code-Workspace-Templates-Index)** — Workspace templates for domain-specific projects
+- **[Claude Code Sysadmin Workspaces Index](https://github.com/danielrosehill/Claude-Code-Sysadmin-Workspaces-Index)** — Workspace templates for systems administration
