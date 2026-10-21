@@ -6,7 +6,7 @@ I will provide, in this repo, links to Github repositories that I have created a
 
 Add a link to my "master" index at the top of the README.md:
 
-https://github.com/danielrosehill/Github-Master-Index
+https://github.com/danielrosehill/Start-Here
 
 Otherwise, your task is to format the repositories provided into a nicely presented index. 
 

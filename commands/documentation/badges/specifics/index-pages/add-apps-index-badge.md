@@ -8,7 +8,7 @@ https://github.com/danielrosehill/Apps-Index
 
 The master index is here:
 
-https://github.com/danielrosehill/Github-Master-Index
+https://github.com/danielrosehill/Start-Here
 
 Please add two badges, using shields.io, to the top of the readme on this project:
 

@@ -17,7 +17,7 @@ Add links (also shields.io) to:
 https://github.com/danielrosehill/Gemini-Vibe-Coding-Projects
 
 - My "master" Index:
-https://github.com/danielrosehill/Github-Master-Index
+https://github.com/danielrosehill/Start-Here
 
 Add this as a section towards the bottom 
 

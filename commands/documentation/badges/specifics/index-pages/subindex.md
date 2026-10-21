@@ -4,10 +4,10 @@ Add a shields.io markdown badge near the top of the readme saying Indexing Repo
 
 Add, also, a link to my master index as a markdown badge:
 
-https://github.com/danielrosehill/Github-Master-Index
+https://github.com/danielrosehill/Start-Here
 
 Add as a section in the README, near the bottom
 
 ## Indexing Repository
 
-This repository is an indexing repository. I create indexing repos to consolidate links to individual repos which I create around a common theme and update these periodically. For a top level index, this is my [master index](https://github.com/danielrosehill/Github-Master-Index). Thanks for visiting!
+This repository is an indexing repository. I create indexing repos to consolidate links to individual repos which I create around a common theme and update these periodically. For a top level index, this is my [master index](https://github.com/danielrosehill/Start-Here). Thanks for visiting!

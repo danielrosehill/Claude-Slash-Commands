@@ -6,7 +6,7 @@ I also have a master index which I use as a "top level" map of the repos I creat
 
 That's here:
 
-https://github.com/danielrosehill/Github-Master-Index
+https://github.com/danielrosehill/Start-Here
 
 Please:
 

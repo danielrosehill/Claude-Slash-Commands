@@ -23,7 +23,7 @@ This repository serves as an index of related repositories organized around a co
 
 ---
 
-**Note:** This is a focused index covering a specific topic area. For a higher-level collection of all repository indexes and other projects, see the [GitHub Master Index](https://github.com/danielrosehill/Github-Master-Index).
+**Note:** This is a focused index covering a specific topic area. For a higher-level collection of all repository indexes and other projects, see the [GitHub Master Index](https://github.com/danielrosehill/Start-Here).
 
 ///
 

@@ -10,4 +10,4 @@ Add links (also shields.io) to:
 https://github.com/danielrosehill/Claude-Code-Repos-Index
 
 - My "master" Index:
-https://github.com/danielrosehill/Github-Master-Index
+https://github.com/danielrosehill/Start-Here
