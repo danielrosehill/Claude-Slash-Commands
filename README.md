@@ -7,7 +7,7 @@
 
 A curated collection of custom slash commands for Claude Code CLI, designed to streamline common development workflows and enforce consistent patterns across projects. This repo also serves as the index for standalone slash command repositories.
 
-*Last updated: 2026-03-25*
+**Last Updated:** October 2026
 
 ---
 
@@ -20,16 +20,6 @@ Slash commands for Linux desktop sysadmin with Claude Code (or any other agent)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Claude--Code--Linux--Desktop--Slash--Commands-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Code-Linux-Desktop-Slash-Commands)
 
-### Claude-File-Organiser-Super-Slash
-One big slash command for filesystem tidying
-
-[![GitHub](https://img.shields.io/badge/GitHub-Claude--File--Organiser--Super--Slash-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-File-Organiser-Super-Slash)
-
-### Claude-Slash-Commands-Home
-Home-level slash commands configuration
-
-[![GitHub](https://img.shields.io/badge/GitHub-Claude--Slash--Commands--Home-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Slash-Commands-Home)
-
 ### AI-Human-Attribution-Adder
 Slash command for AI agents to note who did what
 
@@ -39,11 +29,6 @@ Slash command for AI agents to note who did what
 System prompt, slash command, and agent for codebase optimization
 
 [![GitHub](https://img.shields.io/badge/GitHub-Claude--App--Optimiser-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-App-Optimiser)
-
-### Claude-Document-This
-Slash command for asking Claude Code to document fixes to various target filesystems
-
-[![GitHub](https://img.shields.io/badge/GitHub-Claude--Document--This-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/Claude-Document-This)
 
 ### Claude-MD-Chunk
 Slash command for splitting up CLAUDE.md files
@@ -56,8 +41,6 @@ Slash command for Claude (and agents) to encourage them to avoid reinventing the
 [![GitHub](https://img.shields.io/badge/GitHub-No--Wheel--Inventions-blue?style=flat-square&logo=github)](https://github.com/danielrosehill/No-Wheel-Inventions)
 
 ---
-
-## Commands In This Repo
 
 ## Command Organization Visualization
 
@@ -197,13 +180,11 @@ The index provides:
 
 **Total Commands:** 87
 
-
 ## Ai Engineering
 
 *Path: `commands/public/ai-engineering`*
 
 **Commands in this category:** 1
-
 
 | Command | Description |
 |---------|-------------|
@@ -215,7 +196,6 @@ The index provides:
 
 **Commands in this category:** 1
 
-
 | Command | Description |
 |---------|-------------|
 | [`give-me-number-options`](commands/public/conv-mgmt/give-me-number-options.md) | *No description available* |
@@ -225,7 +205,6 @@ The index provides:
 *Path: `commands/public/development`*
 
 **Commands in this category:** 6
-
 
 | Command | Description |
 |---------|-------------|
@@ -242,7 +221,6 @@ The index provides:
 
 **Commands in this category:** 2
 
-
 | Command | Description |
 |---------|-------------|
 | [`format-code`](commands/public/development/code-editing/format-code.md) | *No description available* |
@@ -253,7 +231,6 @@ The index provides:
 *Path: `commands/public/development/deployment/github`*
 
 **Commands in this category:** 2
-
 
 | Command | Description |
 |---------|-------------|
@@ -266,7 +243,6 @@ The index provides:
 
 **Commands in this category:** 2
 
-
 | Command | Description |
 |---------|-------------|
 | [`hf-dataset`](commands/public/development/deployment/hf/hf-dataset.md) | *No description available* |
@@ -277,7 +253,6 @@ The index provides:
 *Path: `commands/public/development/github-workflow`*
 
 **Commands in this category:** 5
-
 
 | Command | Description |
 |---------|-------------|
@@ -293,7 +268,6 @@ The index provides:
 
 **Commands in this category:** 2
 
-
 | Command | Description |
 |---------|-------------|
 | [`js-to-python`](commands/public/development/language-refactor/js-to-python.md) | *No description available* |
@@ -304,7 +278,6 @@ The index provides:
 *Path: `commands/public/development/python`*
 
 **Commands in this category:** 4
-
 
 | Command | Description |
 |---------|-------------|
@@ -319,7 +292,6 @@ The index provides:
 
 **Commands in this category:** 2
 
-
 | Command | Description |
 |---------|-------------|
 | [`clean-repo`](commands/public/development/repo-org/clean-repo.md) | *No description available* |
@@ -331,7 +303,6 @@ The index provides:
 
 **Commands in this category:** 2
 
-
 | Command | Description |
 |---------|-------------|
 | [`allow-env`](commands/public/development/security/allow-env.md) | *No description available* |
@@ -342,7 +313,6 @@ The index provides:
 *Path: `commands/public/development/ux-design`*
 
 **Commands in this category:** 7
-
 
 | Command | Description |
 |---------|-------------|
@@ -360,7 +330,6 @@ The index provides:
 
 **Commands in this category:** 4
 
-
 | Command | Description |
 |---------|-------------|
 | [`create-changelog`](commands/public/docs/create-changelog.md) | All notable changes to this project will be documented in this file. |
@@ -373,7 +342,6 @@ The index provides:
 *Path: `commands/public/docs/readme`*
 
 **Commands in this category:** 4
-
 
 | Command | Description |
 |---------|-------------|
@@ -388,7 +356,6 @@ The index provides:
 
 **Commands in this category:** 4
 
-
 | Command | Description |
 |---------|-------------|
 | [`analyze-commits`](commands/public/educational/analyze-commits.md) | **Period:** Last 30 days **Total Commits:** 45 - Feature: User authentication system (15 commits) - Refactor: Database layer optimization (8 commits) |
@@ -402,7 +369,6 @@ The index provides:
 
 **Commands in this category:** 2
 
-
 | Command | Description |
 |---------|-------------|
 | [`flatten`](commands/public/filesystem-mgmt/flatten.md) | *No description available* |
@@ -414,7 +380,6 @@ The index provides:
 
 **Commands in this category:** 1
 
-
 | Command | Description |
 |---------|-------------|
 | [`recursive-spellcheck`](commands/public/general-purpose/recursive-spellcheck.md) | *No description available* |
@@ -424,7 +389,6 @@ The index provides:
 *Path: `commands/public/ideation`*
 
 **Commands in this category:** 4
-
 
 | Command | Description |
 |---------|-------------|
@@ -439,7 +403,6 @@ The index provides:
 
 **Commands in this category:** 2
 
-
 | Command | Description |
 |---------|-------------|
 | [`process-stock`](commands/public/media-mgmt/process-stock.md) | *No description available* |
@@ -451,7 +414,6 @@ The index provides:
 
 **Commands in this category:** 1
 
-
 | Command | Description |
 |---------|-------------|
 | [`wrong-number`](commands/public/misc/wrong-number.md) | *No description available* |
@@ -461,7 +423,6 @@ The index provides:
 *Path: `commands/public/operations`*
 
 **Commands in this category:** 7
-
 
 | Command | Description |
 |---------|-------------|
@@ -479,7 +440,6 @@ The index provides:
 
 **Commands in this category:** 1
 
-
 | Command | Description |
 |---------|-------------|
 | [`index-repo`](commands/public/recurrent-tasks/index-repo.md) | Created Description shields.io badge (END TEMPLATE) The shields.io badge should be a Github badge that says View Repo and links to the repository. |
@@ -489,7 +449,6 @@ The index provides:
 *Path: `commands/public/seo-web`*
 
 **Commands in this category:** 2
-
 
 | Command | Description |
 |---------|-------------|
@@ -502,7 +461,6 @@ The index provides:
 
 **Commands in this category:** 1
 
-
 | Command | Description |
 |---------|-------------|
 | [`use-uv`](commands/public/steers/use-uv.md) | *No description available* |
@@ -512,7 +470,6 @@ The index provides:
 *Path: `commands/public/sysadmin`*
 
 **Commands in this category:** 5
-
 
 | Command | Description |
 |---------|-------------|
@@ -528,7 +485,6 @@ The index provides:
 
 **Commands in this category:** 6
 
-
 | Command | Description |
 |---------|-------------|
 | [`btrfs-snapper-health`](commands/public/sysadmin/shared/btrfs-snapper-health.md) | *No description available* |
@@ -543,7 +499,6 @@ The index provides:
 *Path: `commands/public/writing`*
 
 **Commands in this category:** 7
-
 
 | Command | Description |
 |---------|-------------|
@@ -563,5 +518,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Related Indices
 
 - **[Claude Code Projects Index](https://github.com/danielrosehill/Claude-Code-Projects-Index)** — Master index of all Claude Code repos
-- **[Claude Code Workspace Templates Index](https://github.com/danielrosehill/Claude-Code-Workspace-Templates-Index)** — Workspace templates for domain-specific projects
 - **[Claude Code Sysadmin Workspaces Index](https://github.com/danielrosehill/Claude-Code-Sysadmin-Workspaces-Index)** — Workspace templates for systems administration
